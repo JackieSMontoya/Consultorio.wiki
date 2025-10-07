@@ -1,0 +1,84 @@
+Welcome to the Consultorio wiki!
+
+ “Consultorio” es una aplicación de escritorio desarrollada en Java, diseñada para facilitar la gestión básica de un consultorio médico desde una interfaz de línea de comandos. El objetivo es brindar una herramienta sencilla y funcional que permita:
+•Registrar y gestionar doctores, pacientes y citas médicas
+•Guardar y cargar información desde archivos .json
+•Operar de forma local sin necesidad de conexión a internet
+
+Funcionalidades Principales
+
+* Alta de doctores, pacientes y citas
+* Visualización de toda la información registrada
+* Carga automática de datos desde archivos al iniciar
+* Persistencia de datos en formato .json
+* Autenticación básica:
+Usuario: admin
+Contraseña: 1234
+
+La interfaz es totalmente basada en consola, guiando al usuario mediante un menú interactivo con opciones numeradas.
+
+Inicio]
+   |
+[Solicitar usuario y contraseña]
+   |
+¿Credenciales correctas?
+   |
++----------+
+| Sí       |----------------------+
++----------+                      
+   |                              
+[Cargar datos desde JSON]        
+   |                              
+[Mostrar menú principal]        
+   |                         
+| 1. Alta doctor                ||
+| 2. Alta paciente              ||
+| 3. Alta cita                  ||
+| 4. Ver doctores               ||
+| 5. Ver pacientes              ||
+| 6. Ver citas                  ||
+| 7. Guardar                    ||
+| 8. Salir                      ||
++-------------------------------+|
+   |                              
+[Ejecutar opción]                
+   |                              
+¿Salir?                          
+  |                               
+Sí ------------------------------+
+  |
+[Fin]
+
+
+Variables principales 
+* listaDoctores: Lista de objetos Doctor
+
+* listaPacientes: Lista de objetos Paciente
+
+* listaCitas: Lista de objetos Cita
+
+Métodos 
+main(String[] args): Punto de entrada de la aplicación.
+
+validarCredenciales(String usuario, String contrasena): Verifica que el usuario sea "admin" y la contraseña "1234".
+
+cargarBaseDatos(): Carga la lista de doctores desde el archivo JSON.
+
+menu(): Muestra el menú principal y controla las opciones elegidas por el usuario.
+
+altaMedico(): Solicita datos y registra un nuevo doctor.
+
+altaPaciente(): Solicita datos y registra un nuevo paciente.
+
+altaCita(): Solicita datos y registra una nueva cita (asignando doctor y paciente).
+
+verDoctores(): Muestra los doctores registrados.
+
+verPacientes(): Muestra los pacientes registrados.
+
+verCitas(): Muestra las citas registradas.
+
+guardar(): Guarda la lista de doctores en un archivo JSON.
+
+
+Las clases Doctor, Paciente, cita y Main.
